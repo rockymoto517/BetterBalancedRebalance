@@ -162,6 +162,15 @@ BetterRebalanceTable:PostHook(WeaponFactoryTweakData, "init", function(self)
 	self.parts.wpn_fps_ass_m14_body_ruger.stats.total_ammo_mod = 0
 	self.parts.wpn_fps_ass_m14_body_ebr.stats =
 		deep_clone(self.parts.wpn_fps_ass_m14_body_ruger.stats)
+		
+		self.parts.wpn_fps_snp_perry_stock_plastic.stats = {
+		concealment = 13,
+		spread = -4,
+		spread_moving = -4,
+		value = 4,
+		total_ammo_mod = -3
+	}
+
 	-- Grenade ammo stuffs
 	self.parts.wpn_fps_upg_a_grenade_launcher_incendiary.custom_stats.ammo_pickup_min_mul =
 		1.5
